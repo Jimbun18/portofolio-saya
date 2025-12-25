@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Fatahul Qorib</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+    <div id="particles-js"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Fatahul<span>Qorib.</span></a>
+            
+            <div class="nav-controls">
+                <button id="lang-btn" class="btn-lang">EN</button>
+                
+                <button id="theme-btn" class="btn-theme" aria-label="Toggle Dark Mode">
+                    <i class='bx bx-moon'></i>
+                </button>
+                
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link" data-i18n="nav_home">Beranda</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link" data-i18n="nav_about">Tentang</a></li>
+                <li class="nav-item"><a href="#portfolio" class="nav-link" data-i18n="nav_portfolio">Proyek</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link btn-cta" data-i18n="nav_contact">Hubungi Saya</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text fade-in-left">
+                <h3 data-i18n="hero_greet">Halo, Saya</h3>
+                <h1>Fatahul Qorib</h1>
+                <h2 class="subtitle" data-i18n="hero_role">Mahasiswa SI & Web Developer</h2>
+                
+                <h4 class="typing-container">
+                    <span class="type-effect"></span><span class="cursor">|</span>
+                </h4>
+                
+                <p class="hero-desc" data-i18n="hero_desc">
+                    Terbuka untuk peluang Junior Web Developer, Web3 Designer, atau posisi entry-level. Mari menciptakan solusi digital yang bermanfaat.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary" data-i18n="btn_projects">Lihat Proyek</a>
+                    <div class="social-hero">
+                        <a href="https://github.com/Jimbun18" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                        <a href="https://www.linkedin.com/in/fatahul-qorib-4a7a31269" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                        <a href="https://www.instagram.com/fatahul_qorib" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image fade-in-right">
+                <div class="img-wrapper">
+                    <img src="profile.jpg" alt="Fatahul Qorib" class="profile-pic">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about_title">Tentang Saya</h2>
+            <div class="about-content fade-in-up">
+                <p data-i18n="about_p1">
+                    Saya Fatahul Qorib, mahasiswa Sistem Informasi dengan minat pada pengembangan web, sistem informasi, dan Web3. Berpengalaman mengerjakan proyek aplikasi berbasis web, perancangan database, serta pembuatan prototype UI/UX yang berfokus pada kebutuhan pengguna.
+                </p>
+                <br>
+                <p data-i18n="about_p2">
+                    Saya terbiasa bekerja secara terstruktur, mandiri, dan berorientasi solusi, serta aktif mengeksplorasi teknologi modern di bidang Web3 dan AI.
+                </p>
+                
+                <div class="skills-section">
+                    <h3 data-i18n="skills_title">Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card"><i class='bx bxl-html5'></i> HTML & CSS</div>
+                        <div class="skill-card"><i class='bx bxl-javascript'></i> JavaScript</div>
+                        <div class="skill-card"><i class='bx bxl-php'></i> PHP</div>
+                        <div class="skill-card"><i class='bx bxl-laravel'></i> Laravel</div>
+                        <div class="skill-card"><i class='bx bxs-data'></i> MySQL</div>
+                        <div class="skill-card"><i class='bx bxl-figma'></i> Figma UI/UX</div>
+                        <div class="skill-card"><i class='bx bx-analyse'></i> System Analysis</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title" data-i18n="portfolio_title">Karya Terbaru</h2>
+            <div class="portfolio-grid">
+                
+                <div class="project-card fade-in-up">
+                    <div class="card-image">
+                        <img src="absensi.png" alt="Absensi SMK">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="proj1_title">Web App Absensi SMK</h3>
+                        <p data-i18n="proj1_desc">Aplikasi absensi digital sekolah. Mendukung pencatatan kehadiran siswa, pengelolaan data, dan pelaporan terstruktur untuk admin.</p>
+                        <div class="tech-stack">
+                            <span>Laravel</span><span>MySQL</span><span>Web App</span>
+                        </div>
+                        <a href="https://github.com/Jimbun18/absensi" target="_blank" class="repo-link" rel="noopener noreferrer">
+                            <i class='bx bxl-github'></i> Source Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in-up">
+                    <div class="card-image">
+                        <img src="butik.png" alt="Pembukuan Butik">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="proj2_title">Web Pembukuan Butik</h3>
+                        <p data-i18n="proj2_desc">Sistem pembukuan digital usaha butik. Mencakup pesanan custom, manajemen stok desain/bahan, hitung biaya produksi, & invoice otomatis.</p>
+                        <div class="tech-stack">
+                            <span>Accounting</span><span>System Info</span>
+                        </div>
+                        <a href="https://github.com/Jimbun18/butik" target="_blank" class="repo-link" rel="noopener noreferrer">
+                            <i class='bx bxl-github'></i> Source Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card fade-in-up">
+                    <div class="card-image">
+                        <img src="lapor.png" alt="Lapor Banyumas">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="proj3_title">Web pengaduan Banyumas</h3>
+                        <p data-i18n="proj3_desc">Aplikasi layanan publik (Lapor Banyumas). Memungkinkan masyarakat melapor masalah wilayah dengan fitur monitoring status.</p>
+                        <div class="tech-stack">
+                            <span>Laravel</span><span>MySQL</span><span>PHP</span>
+                        </div>
+                        <a href="https://github.com/Jimbun18/lapor-banyumas" target="_blank" class="repo-link" rel="noopener noreferrer">
+                            <i class='bx bxl-github'></i> Source Code
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h2 data-i18n="contact_title">Mari Terhubung</h2>
+            <p data-i18n="contact_sub">Tertarik bekerja sama atau berdiskusi tentang teknologi?</p>
+            
+            <a href="mailto:fatahulqorib@gmail.com" class="email-link">fatahulqorib@gmail.com</a>
+            
+            <div class="footer-socials">
+                <a href="https://github.com/Jimbun18" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                <a href="https://www.linkedin.com/in/fatahul-qorib-4a7a31269" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://www.instagram.com/fatahul_qorib" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            </div>
+            
+            <div class="copyright">
+                <p data-i18n="footer_copy">&copy; 2024 Fatahul Qorib. Inovasi dalam Baris Kode.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
